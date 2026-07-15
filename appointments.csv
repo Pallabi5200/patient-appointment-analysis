@@ -1,0 +1,6 @@
+patient_id,department,status
+P001,Cardiology,Completed
+P002,Dermatology,Cancelled
+P003,Cardiology,Completed
+P004,Neurology,Scheduled
+P005,Dermatology,Completed
